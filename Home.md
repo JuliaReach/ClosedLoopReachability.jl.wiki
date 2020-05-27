@@ -1,13 +1,22 @@
 ## References
 
-- https://dl.acm.org/doi/abs/10.1145/3358230
-- https://arxiv.org/abs/1811.01828
-- https://arxiv.org/pdf/1904.11803.pdf
+- [Verisig: verifying safety properties of hybrid systems with neural network controllers](https://arxiv.org/abs/1811.01828). Radoslav Ivanov, James Weimer, Rajeev Alur, George J. Pappas, Insup Lee.
+
+- [Reachability analysis for neural feedback systems using regressive polynomial rule inference](https://dl.acm.org/doi/10.1145/3302504.3311807). Souradeep Dutta,
+Xin Chen, Sriram Sankaranarayanan.
+
+- [Safety Verification of Cyber-Physical Systems with Reinforcement Learning Control](https://dl.acm.org/doi/abs/10.1145/3358230). Hoang Dung Tran, Manzanas Lopez Diego, Patrick  Musau, Taylor T. Johnson, Xenofon D Koutsoukos.
+
+- [Robustness Verification of Support Vector Machines](https://arxiv.org/abs/1904.11803). Francesco Ranzato, Marco Zanella.
+
+- [NNV: The Neural Network Verification Tool for Deep Neural Networks and Learning-Enabled Cyber-Physical Systems](https://arxiv.org/abs/2004.05519). Hoang-Dung Tran, Xiaodong Yang, Diego Manzanas Lopez, Patrick Musau, Luan Viet Nguyen, Weiming Xiang, Stanley Bak, Taylor T. Johnson.
 
 ## Tools
 
-- https://github.com/Verisig/verisig
-- Sherlock
-- NNV
+- [Verisig](https://github.com/Verisig/verisig)
+- [Sherlock](https://github.com/souradeep-111/sherlock)
+- [NNV](https://github.com/verivital/nnv)
 
 ## ARCH-COMP
+
+- [ARCH-COMP 2019 AINNCS report](https://easychair.org/publications/paper/BFKs)
