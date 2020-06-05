@@ -28,3 +28,21 @@ Xin Chen, Sriram Sankaranarayanan.
 
 - [NNet file format](https://github.com/sisl/NNet)
 - [NeuralVerification.jl](https://github.com/sisl/NeuralVerification.jl)
+- https://github.com/Verisig/verisig/tree/master/examples
+- https://github.com/souradeep-111/sherlock
+- https://github.com/verivital/nnv/tree/master/code/nnv/examples/NNCS/Sherlock-Benchmarks/Benchmark%207
+- https://cps-vo.org/forum/75831
+- https://github.com/rcpsl/ReluVerify
+- https://github.com/souradeep-111/sherlock_2/tree/master/systems_with_networks
+- https://files.sri.inf.ethz.ch/website/papers/DeepZ.pdf
+- https://papers.nips.cc/paper/8278-fast-and-effective-robustness-certification
+- http://elina.ethz.ch/
+- https://github.com/amaleki2/benchmark_closedloop_verification
+- https://dl.acm.org/doi/pdf/10.1145/3302504.3311802
+- https://github.com/souradeep-111/sherlock_2/tree/master/systems_with_networks
+- https://github.com/souradeep-111/Neural-Network-Controller-Verification-Benchmarks-HSCC-2019/blob/master/Benchmarks/Ex_7/NN_output.m
+- https://github.com/verivital/ARCH-COMP19-AINNCS/tree/master/Benchmark%207
+- https://github.com/verivital?page=2
+- https://github.com/verivital/ARCH-2019
+- https://github.com/eth-sri/eran
+- https://github.com/eth-sri/ELINA/pull/49
