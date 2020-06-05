@@ -11,6 +11,8 @@ Xin Chen, Sriram Sankaranarayanan.
 
 - [NNV: The Neural Network Verification Tool for Deep Neural Networks and Learning-Enabled Cyber-Physical Systems](https://arxiv.org/abs/2004.05519). Hoang-Dung Tran, Xiaodong Yang, Diego Manzanas Lopez, Patrick Musau, Luan Viet Nguyen, Weiming Xiang, Stanley Bak, Taylor T. Johnson.
 
+- [Algorithms for verifying deep neural networks](https://arxiv.org/pdf/1903.06758.pdf)
+
 ## Tools
 
 - [Verisig](https://github.com/Verisig/verisig)
