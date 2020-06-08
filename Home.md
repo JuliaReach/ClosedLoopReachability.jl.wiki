@@ -26,6 +26,11 @@ Xin Chen, Sriram Sankaranarayanan.
 - RE: https://github.com/verivital/ARCH-COMP19-AINNCS
 - Main RE repo: https://gitlab.com/goranf/ARCH-COMP/-/tree/master/2019/AINNCS
 
+## Neural networks
+
+- [AI2: Safety and Robustness Certification of Neural Networks with Abstract Interpretation. T. Gehr et al](https://ieeexplore.ieee.org/document/8418593)
+
+
 ## Links
 
 - [NNet file format](https://github.com/sisl/NNet)
