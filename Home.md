@@ -25,6 +25,7 @@ Xin Chen, Sriram Sankaranarayanan.
 - Problems: https://github.com/verivital/ARCH-2019
 - RE: https://github.com/verivital/ARCH-COMP19-AINNCS
 - Main RE repo: https://gitlab.com/goranf/ARCH-COMP/-/tree/master/2019/AINNCS
+- https://github.com/verivital/ARCH-COMP2020
 
 ## Neural networks
 
