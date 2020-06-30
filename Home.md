@@ -18,6 +18,10 @@ Xin Chen, Sriram Sankaranarayanan.
 - [Verisig](https://github.com/Verisig/verisig)
 - [Sherlock](https://github.com/souradeep-111/sherlock)
 - [NNV](https://github.com/verivital/nnv)
+- https://github.com/progirep/planet
+- https://github.com/verivital/nnv/blob/master/code/nnv/nnv.m
+- https://github.com/TrustAI/DeepGO
+- https://github.com/eth-sri/eran
 
 ## ARCH-COMP
 
