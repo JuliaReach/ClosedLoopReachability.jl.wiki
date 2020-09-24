@@ -59,3 +59,9 @@ Xin Chen, Sriram Sankaranarayanan.
 - https://github.com/verivital/ARCH-2019
 - https://github.com/eth-sri/eran
 - https://github.com/eth-sri/ELINA/pull/49
+
+---
+
+## References / application to control systems
+
+- Hagan, Martin T., Howard B. Demuth, and Orlando De Jesús. "An introduction to the use of neural networks in control systems." International Journal of Robust and Nonlinear Control: IFAC‐Affiliated Journal 12.11 (2002): 959-985. [pdf](http://www.et.byu.edu/~beard/papers/reading/HaganDemuthDeJesus02.pdf)
