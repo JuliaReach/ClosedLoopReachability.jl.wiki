@@ -13,7 +13,7 @@ Xin Chen, Sriram Sankaranarayanan.
 
 - [Algorithms for verifying deep neural networks](https://arxiv.org/pdf/1903.06758.pdf)
 
-## Tools
+## Related Tools
 
 - [Verisig](https://github.com/Verisig/verisig)
 - [Sherlock](https://github.com/souradeep-111/sherlock)
@@ -22,6 +22,7 @@ Xin Chen, Sriram Sankaranarayanan.
 - https://github.com/verivital/nnv/blob/master/code/nnv/nnv.m
 - https://github.com/TrustAI/DeepGO
 - https://github.com/eth-sri/eran
+- https://github.com/JmfanBU/ReachNNStar, see  https://link.springer.com/chapter/10.1007/978-3-030-59152-6_30
 
 ## ARCH-COMP
 
