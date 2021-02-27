@@ -23,6 +23,7 @@ Xin Chen, Sriram Sankaranarayanan.
 - https://github.com/TrustAI/DeepGO
 - https://github.com/eth-sri/eran
 - https://github.com/JmfanBU/ReachNNStar, see  https://link.springer.com/chapter/10.1007/978-3-030-59152-6_30
+- https://github.com/PippiaEleonora/NNwithBernstein
 
 ## ARCH-COMP
 
