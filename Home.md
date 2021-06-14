@@ -62,6 +62,10 @@ Xin Chen, Sriram Sankaranarayanan.
 - https://github.com/eth-sri/eran
 - https://github.com/eth-sri/ELINA/pull/49
 
+## Other models
+
+- [NN Controlled Dubins car](https://github.com/JmfanBU/NNCS-Dubins-Car), see also comment in [ARCH-COMP](https://cps-vo.org/node/67819), and the article [Towards verification-aware knowledge distillation for neural-network controlled systems](https://www.scholars.northwestern.edu/en/publications/towards-verification-aware-knowledge-distillation-for-neural-netw)
+
 ---
 
 ## References / application to control systems
