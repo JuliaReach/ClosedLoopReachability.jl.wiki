@@ -64,6 +64,8 @@ Xin Chen, Sriram Sankaranarayanan.
 
 ## Other models
 
+- [Mountain Car problem]() -- ref [here](https://github.com/Verisig/verisig): missing: Add files, Case solving with IA (David's notebook), Case with and without splitting.
+
 - [NN Controlled Dubins car](https://github.com/JmfanBU/NNCS-Dubins-Car), see also comment in [ARCH-COMP](https://cps-vo.org/node/67819), and the article [Towards verification-aware knowledge distillation for neural-network controlled systems](https://www.scholars.northwestern.edu/en/publications/towards-verification-aware-knowledge-distillation-for-neural-netw)
 
 ---
