@@ -30,17 +30,9 @@ Xin Chen, Sriram Sankaranarayanan.
 
 ## ARCH-COMP
 
-- [ARCH-COMP 2019 AINNCS report](https://easychair.org/publications/paper/BFKs)
-- Problems: https://github.com/verivital/ARCH-2019
-- RE: https://github.com/verivital/ARCH-COMP19-AINNCS
-- Main RE repo: https://gitlab.com/goranf/ARCH-COMP/-/tree/master/2019/AINNCS
-- https://github.com/verivital/ARCH-COMP2020
-- https://github.com/amaleki2/benchmark_closedloop_verification
-
-## Neural networks
-
-- [AI2: Safety and Robustness Certification of Neural Networks with Abstract Interpretation. T. Gehr et al](https://ieeexplore.ieee.org/document/8418593)
-
+- ARCH-COMP 2021 AI-NNCS: [Proceedings](https://easychair.org/publications/open/Jq4h), [Benchmarks](https://github.com/verivital/ARCH-COMP2021)
+- ARCH-COMP 2020 AI-NNCS: [Proceedings](https://easychair.org/publications/open/Jvwg), [Benchmarks](https://github.com/verivital/ARCH-COMP2020), [Benchmarks (alternative)](https://github.com/verivital/nnv/tree/master/code/nnv/examples/Submission/ARCH_COMP2020), [Benchmark selection](https://github.com/amaleki2/benchmark_closedloop_verification)
+- ARCH-COMP 2019 AI-NNCS: [Proceedings](https://easychair.org/publications/open/BFKs), [Benchmarks](https://github.com/verivital/ARCH-COMP19-AINNCS), [Benchmarks (alternative)](https://github.com/verivital/ARCH-2019), [Submissions](https://gitlab.com/goranf/ARCH-COMP/-/tree/master/2019/AINNCS)
 
 ## More links
 
@@ -61,7 +53,6 @@ Xin Chen, Sriram Sankaranarayanan.
 - https://github.com/souradeep-111/Neural-Network-Controller-Verification-Benchmarks-HSCC-2019/blob/master/Benchmarks/Ex_7/NN_output.m
 - https://github.com/verivital/ARCH-COMP19-AINNCS/tree/master/Benchmark%207
 - https://github.com/verivital?page=2
-- https://github.com/verivital/ARCH-2019
 - https://github.com/eth-sri/eran
 - https://github.com/eth-sri/ELINA/pull/49
 
