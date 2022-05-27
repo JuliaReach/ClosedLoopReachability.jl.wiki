@@ -13,17 +13,20 @@ Xin Chen, Sriram Sankaranarayanan.
 
 - [Algorithms for verifying deep neural networks](https://arxiv.org/pdf/1903.06758.pdf)
 
-## Related Tools
+## Related tools
 
-- [Verisig](https://github.com/Verisig/verisig)
+- [NeuralVerification.jl](https://github.com/sisl/NeuralVerification.jl) -- Methods to verify DNNs in Julia
+- [NeuralOptimization.jl](https://github.com/castrong/NeuralOptimization.jl) -- Compilation of ReLU network optimization algorithms in Julia
+- [NeuralVerifier.jl](https://github.com/jaypmorgan/NeuralVerifier.jl) -- Verification of DNNs in Julia
+- [Adversarial.jl](https://github.com/jaypmorgan/Adversarial.jl) -- Adversarial attacks for DNNs written with FluxML
+- [ReachNNStar](https://github.com/JmfanBU/ReachNNStar)
 - [Sherlock](https://github.com/souradeep-111/sherlock)
+- [Verisig](https://github.com/Verisig/verisig)
 - [NNV](https://github.com/verivital/nnv)
-- https://github.com/progirep/planet
-- https://github.com/verivital/nnv/blob/master/code/nnv/nnv.m
-- https://github.com/TrustAI/DeepGO
-- https://github.com/eth-sri/eran
-- https://github.com/JmfanBU/ReachNNStar, see  https://link.springer.com/chapter/10.1007/978-3-030-59152-6_30
-- https://github.com/PippiaEleonora/NNwithBernstein
+- [Planet](https://github.com/progirep/planet)
+- [DeepGO](https://github.com/TrustAI/DeepGO)
+- [ERAN](https://github.com/eth-sri/eran)
+- [NNwithBernstein](https://github.com/PippiaEleonora/NNwithBernstein)
 
 ## ARCH-COMP
 
