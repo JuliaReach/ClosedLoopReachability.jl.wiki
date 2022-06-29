@@ -27,6 +27,7 @@ Xin Chen, Sriram Sankaranarayanan.
 - [DeepGO](https://github.com/TrustAI/DeepGO)
 - [ERAN](https://github.com/eth-sri/eran)
 - [NNwithBernstein](https://github.com/PippiaEleonora/NNwithBernstein)
+- [POLAR](https://github.com/ChaoHuang2018/POLAR_Tool)
 
 ## ARCH-COMP
 
